@@ -12,15 +12,14 @@ Three layer separation
 This means adding a new feature only touches the right file.
 Nothing bleeds into everything else.
 
-No ORM (like SQLAlchemy)
 Plain SQL is easier to read and understand.
 Every query is visible and predictable.
 
-**Vite + React with no backend framework on frontend**
+Vite + React with no backend framework on frontend
 Simple fetch() calls to the Flask API.
 No Redux, no extra libraries — just React useState and useEffect.
 
-**Validation before database**
+Validation before database
 Bad data is rejected in schemas.py before it ever reaches the database.
 The database never sees invalid input.
 
